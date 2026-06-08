@@ -1,0 +1,8 @@
+source,destination,distance,time,cost
+A,B,5,10,50
+A,C,8,15,70
+B,D,6,12,40
+C,D,4,8,30
+D,E,7,14,60
+C,E,10,18,90
+B,E,12,22,100
