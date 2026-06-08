@@ -113,6 +113,59 @@ The platform includes:
 * Logistics Analytics Dashboards
 
 ---
+---
+# 📸 Project Screenshots
+
+## 🏠 Dashboard
+
+![Dashboard](outputs/daashboard.png.png)
+
+---
+
+## 🛣 Route Optimizer
+
+### Route Optimizer - Part 1
+
+![Optimizer1](outputs/optimizer_part_1.png.png)
+
+### Route Optimizer - Part 2
+
+![Optimizer2](outputs/optimizer_part_2.png.png)
+
+### Route Optimizer - Part 3
+
+![Optimizer3](outputs/optimizer_part_3.png.png)
+
+---
+
+## 🚦 Traffic Simulator
+
+![Traffic Simulator](outputs/simulator.png.png)
+
+---
+
+## 📊 Analytics
+
+### Analytics Dashboard - Part 1
+
+![Analytics1](outputs/analysis_part_1.png.png)
+
+### Analytics Dashboard - Part 2
+
+![Analytics2](outputs/analysis_part_2.png.png)
+
+---
+
+## 📈 Business Insights
+
+![Business Insights](outputs/insights.png.png)
+
+---
+
+## ℹ️ About Project
+
+![About Project](outputs/about_project.png.png)
+---
 
 # 🧠 Core Algorithm
 
